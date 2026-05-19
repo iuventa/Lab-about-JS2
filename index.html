@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style/style.css">
+    <title>Document</title>
+</head>
+<body>
+    <header id="header">
+        <div class="flex burgerparent">
+            <div class="burger" onclick="burgerbar()">
+              <div class="line"></div>
+              <div class="line"></div>
+              <div class="line"></div>
+          </div>
+        </div>
+        <!-- nav>ul>li*5>a>lorem1 -->
+        <nav>
+            <ul class="flex">
+                <li><a href="#">Lorem.</a></li>
+                <li><a href="#">Corporis.</a></li>
+                <li><a href="#">In!</a></li>
+                <li><a href="#">Ex.</a></li>
+                <li><a href="#">Commodi?</a></li>
+            </ul>
+        </nav>
+      
+    </header>
+    <main>
+        <div class="year">
+            <input type="number" name="year" id="year" placeholder="ჩაწერეთ წელი">
+            <button id="yearBtn">შემოწმება</button>
+            <p id="answer"></p>
+        </div>
+
+    </main>
+    <footer>
+        <h2>Dice Randomizer</h2>
+        <!-- .players>section*2>h3+img -->
+         <div class="players flex">
+            <section>
+                <h3>Player 1</h3>
+                <img src="img/dice1.png" alt="dice" id="image1">
+            </section>
+            <section>
+                <h3>Player 2</h3>
+                <img src="img/dice1.png" alt="dice" id="image2">
+            </section>
+         </div>
+         <button id="rollBtn" class="rollBtn">ROLL your fortune</button>
+         <p id="winner"></p>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+    <script src="js/leap.js"></script>
+    <script src="js/dice.js"></script>
+</body>
+</html>
